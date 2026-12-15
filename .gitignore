@@ -60,3 +60,6 @@ website/site/
 .vscode/
 .idea/
 *.swp
+__pycache__/
+*.pyc
+*.egg-info/
